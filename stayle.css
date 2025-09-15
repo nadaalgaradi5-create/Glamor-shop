@@ -1,0 +1,862 @@
+/* HEADER
+/* تنسيق الصفحة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    /* تحريك المحتوى عند الفتح و الاغلاق */
+    transition: .2s linear;
+}
+
+@media(max-width:991px) {
+    html {
+        font-size: 55%;
+    }
+
+}
+
+
+/*  الناف بار تنسيق*/
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgb(0, 0, .1);
+    height: 80px;
+}
+
+/* cotnact, review, about, home */
+header .navbar a {
+    text-decoration-line: none;
+    font-size: large;
+    color: black;
+    padding: 15px;
+}
+
+/*  hover cotnact, review, about, home */
+header .navbar a:hover {
+    color: #94c9a6
+}
+
+/* اللون تبع الهوفر  */
+:root {
+    --pink: #94c9a6;
+    color: h;
+
+}
+
+/* logo */
+.logo {
+    font-size: 55px;
+    color: #333;
+    font-family: montsrrat;
+    font-style: normal;
+
+}
+
+/* ايقونات الهيدر*/
+header .icons a {
+    font-size: 1rem;
+    justify-content: space-between;
+    padding: 10px;
+    color: #333;
+    text-decoration-line: none;
+
+}
+
+/* header #toggler {
+    display: none;
+
+} */
+
+header .fa-bars {
+    font-size: 1rem;
+    color: #333;
+    border-radius: .2rem;
+    padding: .2rem 0.5rem;
+    cursor: pointer;
+}
+
+@media(max-width:991px) {
+    html {
+        font-size: 55%;
+    }
+
+    header {
+        padding: 2rem;
+    }
+}
+
+
+/* تنسيق الهيدر لما نصغر الشاشة */
+@media(max-width:768px) {
+    header .fa-bars {
+        display: block;
+    }
+
+    header .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #eee;
+        border-top: 1rem solid rgb(0, 0, 0, .1);
+        background: scroll;
+    }
+
+    header .navbar a {
+        margin: 1.5rem;
+        padding: 1.5rem;
+        background: #fff;
+        border: 1rem solid rgb(0, 0, 0, .1);
+        display: block;
+    }
+}
+
+
+/*  الهوفر تبع ايقونات الهيدر*/
+header .icons a:hover {
+    color: var(--pink);
+}
+
+/* HEADER END */
+
+
+/* HOME SECTION */
+section {
+    padding: 2rem 9%;
+}
+
+/* تنسيق الخلفية */
+.home {
+    display: flex;
+    align-items: center;
+    min-height: 120vh;
+    background: url(../html/photos/background1.jpg) no-repeat;
+    background-size: cover;
+    background-position: center ;
+    transform: translateY(-20%);
+
+
+}
+
+
+/* تنسيق النص الاول */
+.content h3 {
+    padding: 20px;
+    transform: translate(.7rem);
+    transform: translateX(-6);
+    transform: translateY(-100px);
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 3rem;
+    color: #333;
+}
+
+/* تنسيق النص الثاني */
+/* .content span { */
+    /* display: block; */
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transform: translateY(-100px);
+    font-size: 20px;
+    color: lightcoral;
+    padding: 0.5rem 0;
+    line-height: 1;
+} */
+
+/* تنسيق البرجراف */
+.home .content p {
+    font-size: 20px;
+    color: 999;
+    font-family: serif;
+    /* transform: translateY(-100px); */
+    padding: 0.5rem 0;
+    
+
+}
+
+/* SHOP NOW */
+.btn {
+    display: inline-block;
+    text-align: center;
+    transform: translateY(100%);
+    text-decoration: none;
+    margin-top: 0.5rem;
+    border-radius: 5rem;
+    background: #333;
+    color: #fff;
+    padding: .8rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.5rem;
+    border: none;
+
+}
+
+.button {
+    text-align: center;
+    transform: translateY(-1200%);
+    text-align: right;
+}
+
+/* هوفر SHOP NOW */
+.btn:hover {
+    background-color: var(--pink);
+}
+
+
+
+/* about us section */
+/* about us */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Robot', sans-serif;
+
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+.heading {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.heading h1 {
+    font-size: 50px;
+    color: #000;
+    margin-bottom: 25px;
+    position: relative;
+
+}
+
+
+.heading h1::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    display: block;
+    margin: 0 auto;
+    background-color: #94c9a6;
+
+}
+
+.heading p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* flex-wrap: wrap; */
+}
+
+.about-image {
+    flex: 1;
+    margin-right: 40px;
+    overflow: hidden;
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.5s ease;
+
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #666;
+}
+
+.about-content .read-more {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    font-size: 19px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.about-content .read-more:hover {
+    background-color:#94c9a6 ;
+}
+
+/* تنسيق 
+   about us */
+@media screen and (max-width: 768px) {
+    .heading {
+        padding: 0px 20px;
+    }
+
+    .heading h1 {
+        font-size: 36px;
+    }
+
+    .heading p {
+        font-size: 17px;
+    }
+
+    .container {
+        padding: 0px;
+    }
+
+    .about {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .about-image {
+        margin-right: 0px;
+        margin-bottom: 20px;
+    }
+
+    .about-content p {
+        padding: 0;
+    }
+
+    about-content .read-more {
+        font-size: 16px;
+
+    }
+
+}
+
+/* about us section ends */
+
+
+/*products section starts */
+
+
+.containerg{
+    display: flex;
+    width: 100%;
+    text-align: center;
+    /* padding: 50px 0px 40px; */
+}
+
+.Gallery{
+width: 90%;
+margin: auto;
+margin-top: 100px;
+display: grid;
+grid-template-columns: repeat(4,1fr);
+grid-gap: 20px;
+}
+.pic{
+    position: relative;
+    height: 220px;
+}
+.pic img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    box-shadow: 3px 3px 5px lightgray;
+    cursor: pointer;
+}
+
+.hh1{
+    /* display: inline; */
+    font-weight: normal;
+    font-size: 35px;
+    position:absolute;
+    margin: 40px 170px;
+}
+/* 
+@keyframes animate{
+    0%{
+        width: 100px;
+    }
+    50%{
+        width: 200px;
+    }
+    100%{
+        width: 100px;
+    }
+}
+
+/* proudct section */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;500;600&display=swap');
+
+*{
+   font-family: 'Nunito', sans-serif;
+   margin:0; padding:0;
+   box-sizing: border-box;
+   outline: none; border:none;
+   text-decoration: none;
+   transition: all .2s linear;
+   text-transform: capitalize;
+}
+
+html{
+   font-size: 62.5%;
+   overflow-x: hidden;
+}
+
+body{
+   background: #eee;
+}
+
+.container-product{
+   max-width: 1200px;
+   margin:0 auto;
+   padding:3rem 2rem;
+}
+
+.container-product .title{
+   font-size: 3.5rem;
+   color:#444;
+   margin-bottom: 3rem;
+   text-transform: uppercase;
+   text-align: center;
+}
+
+.container-product .products-container{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+   gap:2rem;
+}
+
+.container-product .products-container .product{
+   text-align: center;
+   padding:3rem 2rem;
+   background: #fff;
+   box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+   outline: .1rem solid #ccc;
+   outline-offset: -1.5rem;
+   cursor: pointer;
+}
+
+
+.container-product .products-container .product img{
+   height: 25rem;
+}
+
+
+.container-product .products-container .product h3{
+   padding:.5rem 0;
+   font-size: 2rem;
+   color:#444;
+}
+
+.container .products-container .product:hover h3{
+   color:#27ae60;
+}
+
+.container-product .products-container .product .price{
+   font-size: 2rem;
+   color:#444;
+}
+
+.products-preview{
+   position: fixed;
+   top:0; left:0;
+   min-height: 100vh;
+   width: 100%;
+   background: rgba(0,0,0,.8);
+   display: none;
+   align-items: center;
+   justify-content: center;
+}
+
+.products-preview .preview{
+   display: none;
+   padding:2rem;
+   text-align: center;
+   background: #fff;
+   position: relative;
+   margin:2rem;
+   width: 40rem;
+}
+
+.products-preview .preview.active{
+   display: inline-block;
+}
+
+.products-preview .preview img{
+   height: 30rem;
+}
+
+.products-preview .preview .fa-times{
+   position: absolute;
+   top:1rem; right:1.5rem;
+   cursor: pointer;
+   color:#444;
+   font-size: 4rem;
+}
+
+.products-preview .preview .fa-times:hover{
+   transform: rotate(90deg);
+}
+
+.products-preview .preview h3{
+   color:#444;
+   padding:.5rem 0;
+   font-size: 2.5rem;
+}
+
+.products-preview .preview .stars{
+   padding:1rem 0;
+   font-size: 1.7rem;
+}
+
+.products-preview .preview .stars i{
+   color:#27ae60;
+}
+
+.products-preview .preview .stars span{
+   color:#999;
+}
+
+.products-preview .preview p{
+   line-height: 1.5;
+   padding:1rem 0;
+   font-size: 1.6rem;
+   color:#777;
+}
+
+.products-preview .preview .price{
+   padding:1rem 0;
+   font-size: 2.5rem;
+   color:#27ae60;
+}
+
+.products-preview .preview .buttons{
+   display: flex;
+   gap:1.5rem;
+   flex-wrap: wrap;
+   margin-top: 1rem;
+}
+
+.products-preview .preview .buttons a{
+   flex:1 1 16rem;
+   padding:1rem;
+   font-size: 1.8rem;
+   color:#444;
+   border:.1rem solid #444;
+}
+
+.products-preview .preview .buttons a.cart{
+   background: #444;
+   color:#fff;
+}
+
+.products-preview .preview .buttons a.cart:hover{
+   background: #111;
+}
+
+.products-preview .preview .buttons a.buy:hover{
+   background: #444;
+   color:#fff;
+}
+
+
+@media (max-width:991px){
+
+   html{
+      font-size: 55%;
+   }
+
+}
+
+@media (max-width:768px){
+
+   .products-preview .preview img{
+      height: 25rem;
+   }
+
+}
+
+@media (max-width:450px){
+
+   html{
+      font-size: 50%;
+   }
+
+}
+/* table */
+body {
+    font-family: Arial, sans-serif; /* تحديد نوع الخط */
+    margin: 20px; /* إضافة هوامش حول الصفحة */
+}
+
+h1 {
+    text-align: center; /* محاذاة العنوان في المنتصف */
+}
+
+table {
+    width: 100%; /* جعل عرض الجدول 100% من عرض الصفحة */
+    border-collapse: collapse; /* دمج الحدود لتجنب الفراغات */
+    margin-top: 20px; /* إضافة مسافة فوق الجدول */
+}
+
+th, td {
+    border: 1px solid #333; /* إضافة حدود للخلية */
+    padding: 10px; /* إضافة مسافة داخل الخلية */
+    text-align: center; /* محاذاة النص في الوسط */
+}
+
+th {
+    background-color: #f2f2f2; /* تغيير لون خلفية رؤوس الأعمدة */
+}
+
+
+/* footer section */
+@import url('http://fonts.googleapis.com/css?family=Open+Sans:400,700');
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    background-color: #eaf0f2;
+}
+
+header {
+    text-align: center;
+    padding-top: 100px;
+    margin-bottom: 300px;
+    font-size: 35px;
+}
+
+header h2 {
+    color: #f0525f;
+}
+
+header span {
+    color: #eaa03f;
+}
+
+/* The footer is fixed to the bottom of the page */
+
+footer {
+    position: fixed;
+    bottom: 0;
+}
+
+@media (max-height:800px) {
+    footer {
+        position: static;
+    }
+    header {
+        padding-top: 40px;
+    }
+}
+
+.footer-distributed {
+    /* background-color: #2d2a30;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    font: bold 16px sans-serif;
+    padding: 50px 50px 60px 50px;
+    margin-top: 80px; */
+    background-color: #333; /* لون الخلفية */
+    color: #fff; /* لون النص */
+    padding: 20px; /* المساحة الداخلية */
+    position: relative; /* لتحديد موقع الفوتر */
+    left: 0; /* محاذاة للفوتر من اليسار */
+    right: 0; /* محاذاة للفوتر من اليمين */
+    width: 100%; /* جعل عرض الفوتر 100% */
+    text-align: center; /* توسيط النص */
+
+}
+
+.footer-distributed .footer-left, .footer-distributed .footer-center, .footer-distributed .footer-right {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Footer left */
+
+.footer-distributed .footer-left {
+    width: 30%;
+}
+
+.footer-distributed h3 {
+    color: #ffffff;
+    font: normal 36px 'Cookie', cursive;
+    margin: 0;
+}
+
+
+.footer-distributed h3 span {
+    color: #ffffff;
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links {
+    color: #ffffff;
+    margin: 20px 0 12px;
+}
+
+.footer-distributed .footer-links a {
+    display: inline-block;
+    line-height: 1.8;
+    text-decoration: none;
+    color: inherit;
+}
+
+.footer-distributed .footer-company-name {
+    color: #8f9296;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center {
+    width: 35%;
+}
+
+.footer-distributed .footer-center i {
+    background-color: #33383b;
+    color: #ffffff;
+    font-size: 25px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 42px;
+    margin: 10px 15px;
+    vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope {
+    font-size: 17px;
+    line-height: 38px;
+}
+
+.footer-distributed .footer-center p {
+    display: inline-block;
+    color: #ffffff;
+    vertical-align: middle;
+    margin: 0;
+}
+
+.footer-distributed .footer-center p span {
+    display: block;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.footer-distributed .footer-center p a {
+    color: #ffffff;
+    text-decoration: none;
+    ;
+}
+
+/* Footer Right */
+
+.footer-distributed .footer-right {
+    width: 30%;
+}
+
+.footer-distributed .footer-company-about {
+    line-height: 20px;
+    color: #92999f;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.footer-distributed .footer-company-about span {
+    display: block;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-distributed .footer-icons {
+    margin-top: 25px;
+}
+
+.footer-distributed .footer-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    background-color: #33383b;
+    border-radius: 2px;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 3px;
+    margin-bottom: 5px;
+}
+
+.footer-distributed .footer-icons a:hover {
+    background-color: #3F71EA;
+}
+
+.footer-links a:hover {
+    color: #3F71EA;
+}
+
+@media (max-width: 880px) {
+    .footer-distributed .footer-left, .footer-distributed .footer-center, .footer-distributed .footer-right {
+        display: block;
+        width: 100%;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .footer-distributed .footer-center i {
+        margin-left: 0;
+    }
+} 
+
+
+
+
